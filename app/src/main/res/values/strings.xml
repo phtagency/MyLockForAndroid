@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">MyLock</string>
+    <string name="developer_name">Parvej Husen Talukder</string>
+    <string name="developer_website">pht.dev.bd</string>
+    <string name="developer_website_url">https://pht.dev.bd</string>
+    <string name="app_version_label">1.0.0</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">MyLock App Protection</string>
+    <string name="accessibility_service_description">Detects when a locked app is opened so MyLock can immediately protect it with your PIN. No screen content or personal data is read, stored, or shared.</string>
+
+    <!-- Navigation -->
+    <string name="nav_apps">Apps</string>
+    <string name="nav_setup">Setup</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Required</string>
+    <string name="status_optional">Optional</string>
+    <string name="status_active">Protection Active</string>
+    <string name="status_incomplete">Setup Needed</string>
+
+    <!-- PIN Screen -->
+    <string name="pin_create_title">Create Master PIN</string>
+    <string name="pin_create_subtitle">Choose a 4-digit PIN to protect your locked apps.</string>
+    <string name="pin_confirm_title">Confirm Master PIN</string>
+    <string name="pin_confirm_subtitle">Re-enter your 4-digit PIN to finish setup.</string>
+    <string name="pin_verify_title">Enter Master PIN</string>
+    <string name="pin_verify_subtitle">Unlock to continue to MyLock.</string>
+    <string name="pin_change_current_title">Current PIN</string>
+    <string name="pin_change_current_subtitle">Enter your current 4-digit PIN to continue.</string>
+    <string name="pin_change_new_title">New Master PIN</string>
+    <string name="pin_change_new_subtitle">Choose a new 4-digit master PIN.</string>
+    <string name="pin_change_confirm_title">Confirm New PIN</string>
+    <string name="pin_change_confirm_subtitle">Re-enter your new PIN to save it.</string>
+    <string name="pin_error_incorrect">Incorrect PIN. Try again.</string>
+    <string name="pin_error_mismatch">PINs did not match. Please try again.</string>
+    <string name="pin_error_locked_out">Too many attempts. Wait %1$d s.</string>
+    <string name="pin_changed_toast">Master PIN updated securely</string>
+    <string name="pin_created_toast">Master PIN saved with Keystore encryption</string>
+    <string name="lock_screen_protected_by">Protected by MyLock</string>
+    <string name="lock_screen_enter_pin">Enter PIN to open %1$s</string>
+    <string name="lock_screen_go_home">Return Home</string>
+    <string name="cd_backspace">Delete last digit</string>
+    <string name="cd_clear_pin">Clear PIN</string>
+    <string name="cd_pin_dots">PIN entry progress: %1$d of 4 digits entered</string>
+    <string name="cd_app_icon">%1$s app icon</string>
+    <string name="cd_shield_illustration">MyLock glass security shield illustration</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_search_hint">Search installed apps…</string>
+    <string name="apps_filter_all">All</string>
+    <string name="apps_filter_locked">Locked</string>
+    <string name="apps_filter_unlocked">Unlocked</string>
+    <string name="apps_summary_locked_format">%1$d protected</string>
+    <string name="apps_summary_ready">Tap any switch to lock an app</string>
+    <string name="apps_banner_setup_title">Finish permission setup</string>
+    <string name="apps_banner_setup_body">Enable Accessibility &amp; Overlay so locked apps are intercepted instantly.</string>
+    <string name="apps_empty_title">No apps found</string>
+    <string name="apps_empty_search">Try clearing your search filter.</string>
+    <string name="apps_empty_locked">No apps locked yet. Toggle a switch from All to protect your privacy.</string>
+    <string name="apps_empty_unlocked">All installed apps are currently locked.</string>
+    <string name="apps_loading">Loading installed apps…</string>
+
+    <!-- Setup / Permissions Screen -->
+    <string name="setup_hero_title">Activate Real-Time Guard</string>
+    <string name="setup_hero_subtitle">MyLock runs purely on your device with near-zero battery usage. Grant the permissions below to protect your apps.</string>
+    <string name="setup_perm_accessibility_title">Accessibility Service</string>
+    <string name="setup_perm_accessibility_desc">Event-driven app launch detection with minimal battery impact. Only package names are checked—no screen text or inputs are ever read.</string>
+    <string name="setup_perm_overlay_title">Display Over Other Apps</string>
+    <string name="setup_perm_overlay_desc">Lets MyLock immediately present the PIN lock screen over a locked app so private content stays hidden.</string>
+    <string name="setup_perm_usage_title">Usage Access</string>
+    <string name="setup_perm_usage_desc">Optional backup permission that improves foreground app detection accuracy on certain Android devices.</string>
+    <string name="setup_all_ready">All essential permissions are active. Your locked apps are protected.</string>
+    <string name="setup_continue_to_apps">Manage Locked Apps</string>
+    <string name="setup_privacy_note">100% offline • No analytics • Encrypted via Android Keystore</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_section_security">Security</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_protection">Protection</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_change_pin_title">Change Master PIN</string>
+    <string name="settings_change_pin_subtitle">Update your 4-digit encrypted PIN</string>
+    <string name="settings_lock_self_title">Lock MyLock on Open</string>
+    <string name="settings_lock_self_subtitle">Require PIN whenever you return to MyLock</string>
+    <string name="settings_relock_title">Re-Lock Behavior</string>
+    <string name="settings_relock_immediate">Immediately when leaving app</string>
+    <string name="settings_relock_screen_off">Only when screen turns off</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_permissions_title">Protection Permissions</string>
+    <string name="settings_permissions_ready">All essential permissions granted</string>
+    <string name="settings_permissions_pending">Action needed to enable locking</string>
+    <string name="about_line_app">App Name: MyLock</string>
+    <string name="about_line_dev">Developed by: Parvej Husen Talukder</string>
+    <string name="about_line_web">Website: pht.dev.bd</string>
+    <string name="about_footer">Built with Kotlin, Jetpack Compose &amp; Android Keystore encryption.</string>
+    <string name="about_open_website">Visit Website</string>
+</resources>

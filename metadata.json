@@ -1,0 +1,6 @@
+{
+  "name": "MyLock",
+  "description": "Secure, battery-efficient Android app locker with encrypted PIN protection. Developed by Parvej Husen Talukder (pht.dev.bd).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
